@@ -1,0 +1,61 @@
+{
+  "name": "x402-agent-swarm-solana",
+  "version": "1.0.0",
+  "description": "Autonomous AI agent swarm with x402 micropayments on Solana blockchain",
+  "main": "src/x402-agent-swarm-solana.ts",
+  "type": "module",
+  "scripts": {
+    "dev": "ts-node src/x402-agent-swarm-solana.ts",
+    "build": "tsc",
+    "start": "node dist/x402-agent-swarm-solana.js",
+    "test": "jest",
+    "test:devnet": "SOLANA_RPC_URL=https://api.devnet.solana.com npm run dev",
+    "test:mainnet": "SOLANA_RPC_URL=https://api.mainnet-beta.solana.com npm run dev",
+    "lint": "eslint src/**/*.ts",
+    "format": "prettier --write src/**/*.ts"
+  },
+  "keywords": [
+    "x402",
+    "solana",
+    "agent",
+    "swarm",
+    "ai",
+    "autonomous",
+    "micropayments",
+    "blockchain",
+    "usdc",
+    "claude"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.27.0",
+    "@solana/web3.js": "^1.95.0",
+    "@solana/spl-token": "^0.4.8",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.9.0",
+    "@typescript-eslint/eslint-plugin": "^6.10.0",
+    "@typescript-eslint/parser": "^6.10.0",
+    "eslint": "^8.52.0",
+    "jest": "^29.7.0",
+    "prettier": "^3.0.3",
+    "ts-jest": "^29.1.1",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.2.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/x402-agent-swarm-solana.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/x402-agent-swarm-solana/issues"
+  },
+  "homepage": "https://github.com/yourusername/x402-agent-swarm-solana#readme"
+}
